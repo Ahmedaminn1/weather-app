@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(154, 175, 183);
+  font-family: sans-serif;
+}
+
+.container {
+  width: 400px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.search-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-box input {
+  width: 84%;
+  font-size: 18px;
+  text-transform: capitalize;
+  color: #000;
+  background-color: #e6f5fb;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+.search-box input::placeholder {
+  color: #000;
+}
+
+.search-box button {
+  width: 46px;
+  height: 46px;
+  background-color: #e6f5fb;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  margin-left: 12px;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  color: #fff;
+  background-color: #676767;
+}
+
+.weather-body {
+  display: none; 
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+  animation: fadeIn 0.6s ease;
+}
+
+.weather-box {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.temperature {
+  font-size: 40px;
+  font-weight: 800;
+  position: relative;
+}
+
+.temperature sup {
+  font-size: 18px;
+  position: absolute;
+  top: 4px;
+}
+
+.description {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.weather-details {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.humidity,
+.wind {
+  display: flex;
+  align-items: center;
+}
+
+.weather-details i {
+  font-size: 36px;
+}
+
+.text {
+  margin-left: 10px;
+}
+
+.text span {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+
+.location_not_found {
+  display: none;
+  margin-top: 25px;
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
